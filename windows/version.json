@@ -1,0 +1,10 @@
+{
+    "version":  "1.0.32",
+    "file":  "Airymora-Self-Studio-Setup-1.0.32.exe",
+    "remote":  "Airymora-Self-Studio-Setup-1.0.32.exe.gz",
+    "gzip":  true,
+    "sha256":  "83663012e35ddabbe088fc7af246aec4fe945e3bf4852fce4cf02e2bcb015f6a",
+    "size":  92479579,
+    "notes":  "Pembaruan pindah ke GitHub (pusat Firebase kena kuota 509). Sinkron keuangan Studio Manager menyala otomatis (hanya sesi sejak hari penyalaan). Voucher dikelola di Studio Manager.",
+    "date":  "2026-12-15T14:32:20"
+}
